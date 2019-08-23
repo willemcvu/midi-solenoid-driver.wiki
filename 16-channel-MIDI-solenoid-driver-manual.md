@@ -17,7 +17,7 @@ Sources for this board are located here: https://github.com/willemcvu/midi-solen
 
 # Wiring/connections
 * Power in
-  * First, connect the power in to the green terminal block. Be sure to connect positive to the side labelled with a plus on both the front and back silkscreen of the PCB. __If you reverse-voltage your board, you won't be getting a replacement!__
+  * First, connect the power in to the green two-connection terminal block by the fuses. Be sure to connect positive to the side labelled with a plus on both the front and back silkscreen of the PCB. __If you reverse-voltage your board, you won't be getting a replacement!__
 * Solenoids
   * Next, connect the solenoids you'd like to control to the large green output terminal block, in pairs, starting on the left at channel 1. Channel "1" is the lowest note, channel "16" is the highest note.
     * __Note:__ This direction can be changed by changing and reflashing the board firmware. I will add a flag to the firmware at some point to allow this to be done very easily.
